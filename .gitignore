@@ -1,0 +1,42 @@
+# REPOSITORY PUBBLICO MINIMO (lista bianca)
+# Su GitHub va solo l'essenziale per chi legge: README, licenza, le formule Python di
+# valutazione con i loro test e, per ogni caso reale, pagina del caso, pitch, modello e football field.
+# Tutto il resto (generatore Excel/Word, playbook, docs, config, data, script, report completi,
+# SCELTE/VERIFICA, fonti, caso DEMO fittizio) resta solo in locale.
+# Per pubblicare un nuovo caso basta il suo nome di cartella nelle righe sotto (es. 07-XYZ).
+
+# 1) ignora tutto...
+*
+# ...ma continua a guardare dentro le cartelle (serve alle eccezioni annidate)
+!*/
+
+# 2) file di primo livello pubblici
+!/.gitignore
+!/README.md
+!/LICENSE
+
+# 3) il codice Python che conta per chi legge: le formule di valutazione e i loro test
+!/erkit/__init__.py
+!/erkit/valuation_utils/*.py
+!/tests/__init__.py
+!/tests/test_valuation_utils.py
+
+# 4) per i casi reali: pagina del caso, fast pitch, modello, football field
+!/cases/0[1-9]-*/README.md
+!/cases/0[1-9]-*/pitch-*.pdf
+!/cases/0[1-9]-*/model-*.xlsx
+!/cases/0[1-9]-*/charts/football.png
+!/cases/[1-9][0-9]-*/README.md
+!/cases/[1-9][0-9]-*/pitch-*.pdf
+!/cases/[1-9][0-9]-*/model-*.xlsx
+!/cases/[1-9][0-9]-*/charts/football.png
+
+# 5) casi tenuti in locale per ora (non pubblicati)
+/cases/04-PRY/**
+/cases/05-RACE/**
+
+# 6) mai pubblicare, anche se rientrano nelle regole sopra
+~$*
+cases/*/sources/
+data/**/private/
+.env
