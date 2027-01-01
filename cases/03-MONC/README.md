@@ -10,7 +10,7 @@ Da leggere: il [pitch in due pagine](pitch-MONC.pdf) e il [modello Excel](model-
 
 ## L'azienda in breve
 
-- **Chi è:** Gruppo italiano del lusso con i marchi Moncler e Stone Island; il fondatore Remo Ruffini è presidente e AD e, tramite Double R, primo azionista (18,2%).
+- **Chi è:** Gruppo italiano del lusso con i marchi Moncler e Stone Island; Remo Ruffini, che lo guida dal 2003, è presidente esecutivo e, tramite Double R, primo azionista (18,2%); da aprile 2026 l'AD è Bartolomeo Rongone.
 - **Cosa fa:** Piumini di alta gamma, abbigliamento, calzature e accessori; il marchio Moncler vende l'87% attraverso negozi diretti e online, e l'Asia vale il 52% dei suoi ricavi.
 - **Posizionamento:** Leader nei capispalla di lusso con un margine EBITDA intorno al 39-40%, sopra quasi tutti i peer, in un settore del lusso tornato a crescere poco dopo il boom 2021-23.
 - **ESG:** Per il settimo anno nei Dow Jones Best-in-Class World ed Europe con il punteggio più alto del settore (S&P Global, 2026); siti diretti carbon neutral, target SBTi, tracciabilità della piuma (DIST).
